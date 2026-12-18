@@ -1,0 +1,32 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "date-firme"
+version = "1.0.0"
+description = "Date firme după CUI din ANAF (denumire, Reg. Com., sediu, TVA, e-Factura) și validare CUI offline. Romanian company data by CUI/CIF."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.9"
+authors = [{ name = "Fast IT", email = "office@fast-it.ro" }]
+keywords = ["anaf", "cui", "cif", "romania", "e-factura", "date firme", "date-firme", "company data", "vat"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Operating System :: OS Independent",
+  "Intended Audience :: Developers",
+  "Natural Language :: Romanian",
+  "Topic :: Office/Business :: Financial :: Accounting",
+  "Typing :: Typed",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://mentorsync.ro/date-firme"
+Documentation = "https://mentorsync.ro/date-firme"
+Source = "https://github.com/fast-it-ro/date-firme-py"
+Issues = "https://github.com/fast-it-ro/date-firme-py/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/date_firme"]
